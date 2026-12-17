@@ -12,5 +12,6 @@ Voraussetzungen
 
 Für die datenbankgestützten Funktionen wird ein kompatibles Backend benötigt.
 
-Datenschutz
+Datenschutz:
+https://zg5755gjj8-ship-it.github.io/cmtracker/privacy.html
 
